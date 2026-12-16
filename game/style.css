@@ -1,0 +1,32 @@
+/* STASIUN KECIL: DUA PAGI — page shell. The game itself is one canvas;
+   this only centres it on a deep teal backdrop and keeps it crisp. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0c242e radial-gradient(1200px 700px at 50% 38%, #17404a 0%, #0c242e 70%);
+  overflow: hidden;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+#stage {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game {
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
